@@ -1366,7 +1366,7 @@
   family: Kempf
   role: phd
   from: 2023-09-01
-  to: 2026-09-30
+  to: 2026-12-15
   nationality: fr
   linkedin: "www.linkedin.com/in/dorian-kempf-0b694b1b3"
   github: "https://github.com/Doriankmf"
@@ -1452,7 +1452,7 @@
   family: Muraccioli
   role: phd
   from: 2024-01-15
-  to: 2027-01-14
+  to: 2027-04-30
   nationality: fr
   linkedin: "https://www.linkedin.com/in/bastien-muraccioli-0b5b41174/"
   scholar: "https://scholar.google.com/citations?user=8dq_c30AAAAJ&hl"
@@ -1704,7 +1704,7 @@
   family: Pinon
   role: phd
   from: 2024-12-01
-  to: 2027-11-30
+  to: 2026-12-31
   nationality: fr
 - id: vilfroy
   given: Seanan
@@ -2561,7 +2561,7 @@
 - id: gomez-gonzalez
   given: Jesus
   family: Gomez Gonzalez
-  role: coming-engineer
+  role: engineer
   from: 2026-11-09
   to: 2027-03-31
   nationality: co
@@ -2613,13 +2613,6 @@
       from: 2026-08-28
       to: 2026-10-17
   nationality: pt
-- id: trejo-lavin
-  given: Ximena
-  family: Trejo Lavin
-  role: coming-engineer
-  from: 2026-12-01
-  to: 2027-03-31
-  nationality: mx
 - id: chan
   given: Mau Yuen
   family: Chan
@@ -2634,3 +2627,39 @@
   from: 2026-09-01
   to: 2028-03-31
   nationality: gb
+- id: cavazos-gonzalez
+  given: Jose
+  family: Cavazos Gonzalez
+  role: coming-undergraduate
+  from: 2027-01-04
+  to: 2027-04-02
+  nationality: us
+  nationality2: mx
+- id: soni-cuevas
+  given: David
+  family: Soni Cuevas
+  role: coming-undergraduate
+  from: 2027-01-04
+  to: 2027-04-02
+  nationality: mx
+- id: rodriguez-chavez
+  given: Graciela
+  family: Rodríguez Cháv
+  role: coming-undergraduate
+  from: 2027-03-15
+  to: 2027-08-13
+  nationality: mx
+- id: trovatello
+  given: Alessandro
+  family: Trovatello
+  role: coming-phd
+  from: 2027-01-01
+  to: 2027-12-31
+  nationality: it
+- id: rosa-carvalho
+  given: Thiago
+  family: Rosa Carvalho
+  role: coming-master
+  from: 2027-04-05
+  to: 2027-09-30
+  nationality: br
