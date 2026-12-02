@@ -11756,6 +11756,9 @@
   pdf: https://ieeexplore.ieee.org/document/11777028
   lab: jrl
   month: september 27-october 1
+  prj: https://safe-rl-qp.github.io/
+  projects:
+  - shields
 - id: tako:sensors:2026
   year: 2026
   title: Robust Readout of Cross-Point Resistive Arrays via Time-Domain Optimization
