@@ -11770,6 +11770,24 @@
     given: Taisuke
   lab: jrl
   month: october 25-october 28
+- id: mori:humanoidss:2026
+  year: 2026
+  title: State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics
+    in Humanoid Robots
+  booktitle: IEEE-RAS International Conference on Humanoid Robots
+  authors:
+  - id: mori
+  - family: Matsuda
+    given: Shoichi
+  - family: Ishigaki
+    given: Taiki
+  - id: benalleguem
+  - id: hamze
+  - family: Yukizaki
+    given: Soh
+  - id: yoshida
+  lab: jrl
+  month: december 6-december 9
 - id: domae:tmlr:2026
   year: 2026
   title: The Embodiment Gap in Robot Foundation Models
@@ -12190,3 +12208,6 @@
 - id: hermus:icra:2026
   projects:
   - iam
+- id: mori:humanoids:2026
+  projects:
+  - icph
