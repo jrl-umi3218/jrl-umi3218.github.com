@@ -11915,8 +11915,7 @@
     Visual-Guided Robotic Assembly'
   booktitle: IEEE/SICE International Symposium on System Integration
   authors:
-  - family: Joya-Paez
-    given: Sebastian
+  - id: joyapaez
   - id: kanehiro
   lab: jrl
   month: january 11-january 14
