@@ -11796,8 +11796,7 @@
   authors:
   - family: Gómez Vargas
     given: Roberto
-  - family: Cisneros Limon
-    given: Rafael
+  - id: cisneros
   lab: jrl
   month: january 11-january 14
 - id: ruble:sii:2027
@@ -11810,8 +11809,7 @@
     given: Louis
   - id: martinez-vilchis
   - id: benalleguem
-  - family: Cisneros Limon
-    given: Rafael
+  - id: cisneros
   - id: aandre
   lab: jrl
   month: january 11-january 14
@@ -11826,8 +11824,7 @@
   - family: Gómez Vargas
     given: Roberto
   - id: phamk
-  - family: Cisneros Limon
-    given: Rafael
+  - id: cisneros
   - id: duvinage
   - id: vazquez
   - family: Islam
@@ -11886,8 +11883,8 @@
   authors:
   - id: kessy
   - id: dhaene
-  - family: André
-    given: Antoine Nand Caron
+  - id: aandre
+  - id: carong
   lab: jrl
   month: january 11-january 14
 - id: luca:sii:2027
