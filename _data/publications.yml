@@ -11788,6 +11788,162 @@
   - id: yoshida
   lab: jrl
   month: december 6-december 9
+- id: gomez-vargas:sii:2027
+  year: 2027
+  title: 'A Supervised ROS 2 Architecture for Autonomous Mapping: Modular Exploration-Management
+    Framework'
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - family: Gómez Vargas
+    given: Roberto
+  - family: Cisneros Limon
+    given: Rafael
+  lab: jrl
+  month: january 11-january 14
+- id: ruble:sii:2027
+  year: 2027
+  title: A Reproducible Vision-Based Framework for Evaluating Humanoid Teleoperation
+    Performance
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - family: Rublé
+    given: Louis
+  - id: martinez-vilchis
+  - id: benalleguem
+  - family: Cisneros Limon
+    given: Rafael
+  - id: aandre
+  lab: jrl
+  month: january 11-january 14
+- id: euribe:sii:2027
+  year: 2027
+  title: An Integrated Perception, Navigation, and Manipulation Pipeline for Semi-Autonomous
+    Door Opening with a Mobile Manipulator
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - family: Euribe Vargas
+    given: Andrée
+  - family: Gómez Vargas
+    given: Roberto
+  - id: phamk
+  - family: Cisneros Limon
+    given: Rafael
+  - id: duvinage
+  - id: vazquez
+  - family: Islam
+    given: Samar
+  lab: jrl
+  month: january 11-january 14
+- id: ahmed:sii:2027
+  year: 2027
+  title: How Much Does Saliency Accuracy Matter for Saliency-Guided 360-Degree Image
+    Compression? (I)
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: ahmed
+  - family: Senouci
+    given: Sidi-Mohammed
+  - family: Brunet
+    given: Philippe
+  - id: carong
+  - id: imamoglu
+  lab: jrl
+  month: january 11-january 14
+- id: orbea:sii:2027
+  year: 2027
+  title: 'From Perception to Knowledge: A ROS 2 Integration Framework for Human-Robot
+    Interaction on Mirokai'
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - family: Orbea Jerez
+    given: David
+  - id: carong
+  - id: jokinen
+  - id: benalleguem
+  - family: Del Cerro
+    given: Jaime
+  - family: Barrientos
+    given: Antonio
+  lab: jrl
+  month: january 11-january 14
+- id: caron:sii:2027
+  year: 2027
+  title: RGB-D 360-Degree SLAM with Learned Depth
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: carong
+  - family: Sevillano Colina
+    given: Kimberly
+  - id: paula
+  - id: imamoglu
+  lab: jrl
+  month: january 11-january 14
+- id: kessy:sii:2027
+  year: 2027
+  title: 'Benchmarking Monocular Metric Depth Estimation Models for Robotics: Potential
+    and Limitations'
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: kessy
+  - id: dhaene
+  - family: André
+    given: Antoine Nand Caron
+  lab: jrl
+  month: january 11-january 14
+- id: luca:sii:2027
+  year: 2027
+  title: Force-On-Demand Internal Force Regulation for Dual-Arm Cooperative Manipulation
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: morello
+  - id: kumagai
+  - id: kanehiro
+  lab: jrl
+  month: january 11-january 14
+  projects:
+  - post5g
+- id: kajitsuka:sii:2027
+  year: 2027
+  title: Online Adaptation to Latent Physical Properties for Learning from Demonstration
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: kajitsuka
+  - id: murooka
+  - id: kanehiro
+  lab: jrl
+  month: january 11-january 14
+- id: joya:sii:2027
+  year: 2027
+  title: 'From 3D Point Clouds to Buildable Structures: A Shape-Aware Pipeline for
+    Visual-Guided Robotic Assembly'
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - family: Joya-Paez
+    given: Sebastian
+  - id: kanehiro
+  lab: jrl
+  month: january 11-january 14
+- id: murooka:sii:2027
+  year: 2027
+  title: Evaluating Tactile Foundation Models for End-To-End Imitation Learning in
+    Contact-Rich Manipulation
+  booktitle: IEEE/SICE International Symposium on System Integration
+  authors:
+  - id: murooka
+  - family: Nakajo
+    given: Ryoichi
+  - family: Motoda
+    given: Tomohiro
+  - family: Makihara
+    given: Koshi
+  - family: Oh
+    given: Hanbit
+  - family: Shirai
+    given: Keisuke
+  - family: Domae
+    given: Yukiyasu
+  lab: jrl
+  month: january 11-january 14
 - id: domae:tmlr:2026
   year: 2026
   title: The Embodiment Gap in Robot Foundation Models
