@@ -11668,6 +11668,8 @@
   pdf: https://ieeexplore.ieee.org/document/11261634
   lab: jrl
   month: september
+  projects:
+  - iam
 - id: noel:ark:2026
   year: 2026
   title: Coaxial Multi-Channel Rotary Transmission Device
@@ -11726,6 +11728,23 @@
   projects:
   - antnoid
   prj: https://unit.aist.go.jp/isri/isri-jrl/en/projects/project-antnoid.html
+- id: boillereaux:bea:2026
+  year: 2026
+  title: 'Normal and shear forces measurements at the interface of the skin–knee distraction
+    orthosis during squatting: A feasibility study'
+  booktitle: Biomedical Engineering Advances
+  authors:
+  - family: Boillereaux
+    given: Léa
+  - family: Yan
+    given: Youcan
+  - family: Jourdan
+    given: Franck
+  - id: kheddar
+  - family: Le Floc’h
+    given: Simon
+  pdf: https://www.sciencedirect.com/science/article/pii/S266709922600023X
+  lab: jrl
 - id: liu:icprw:2026
   year: 2026
   title: Monocular Visual SLAM that works with Pre-built Point Cloud Maps using Point
@@ -11770,7 +11789,7 @@
     given: Taisuke
   lab: jrl
   month: october 25-october 28
-- id: mori:humanoidss:2026
+- id: mori:humanoids:2026
   year: 2026
   title: State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics
     in Humanoid Robots
@@ -11788,6 +11807,8 @@
   - id: yoshida
   lab: jrl
   month: december 6-december 9
+  projects:
+  - icph
 - id: gomez-vargas:sii:2027
   year: 2027
   title: 'A Supervised ROS 2 Architecture for Autonomous Mapping: Modular Exploration-Management
@@ -12357,9 +12378,3 @@
   - id: ayusawa
   - id: yoshida
   pdf: https://staff.aist.go.jp/e.yoshida/papers/imamrua-sii2014-proc.pdf
-- id: hermus:icra:2026
-  projects:
-  - iam
-- id: mori:humanoids:2026
-  projects:
-  - icph
