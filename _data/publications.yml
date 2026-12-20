@@ -11745,6 +11745,27 @@
     given: Simon
   pdf: https://www.sciencedirect.com/science/article/pii/S266709922600023X
   lab: jrl
+  month: november
+- id: scherrer:mbj:2026
+  year: 2026
+  title: 'Online-compatible EMG onset detection: benchmarking common detectors under
+    large signal variability'
+  booktitle: Multidisciplinary Biomechanics Journal
+  authors:
+  - family: Scherrer
+    given: Louise
+  - id: kheddar
+  - family: Desmyttere
+    given: Gauthier
+  - family: Dusfour
+    given: Gilles
+  - family: Jorgensen
+    given: Christian
+  - family: Ramdani
+    given: Sofiane
+  pdf: http://mbj.episciences.org/19201
+  lab: jrl
+  month: october
 - id: liu:icprw:2026
   year: 2026
   title: Monocular Visual SLAM that works with Pre-built Point Cloud Maps using Point
