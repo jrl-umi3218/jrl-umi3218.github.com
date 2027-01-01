@@ -1364,9 +1364,12 @@
 - id: kempf
   given: Dorian
   family: Kempf
-  role: phd
-  from: 2023-09-01
-  to: 2026-12-15
+  role: alumni
+  from: 2026-12-16
+  past-roles:
+    - role: phd
+      from: 2023-09-01
+      to: 2026-12-15
   nationality: fr
   linkedin: "www.linkedin.com/in/dorian-kempf-0b694b1b3"
   github: "https://github.com/Doriankmf"
@@ -1702,9 +1705,12 @@
 - id: pinon
   given: Pierre
   family: Pinon
-  role: phd
-  from: 2024-12-01
-  to: 2026-12-31
+  role: alumni
+  from: 2027-01-01
+  past-roles:
+    - role: phd
+      from: 2024-12-01
+      to: 2026-12-31
   nationality: fr
 - id: vilfroy
   given: Seanan
@@ -1955,8 +1961,8 @@
 - id: oubraim
   given: Walid
   family: Oubraim
-  role: alumni
-  from: 2025-09-18
+  role: phd
+  from: 2026-12-01
   past-roles:
     - role: master
       from: 2025-03-19
@@ -2099,7 +2105,7 @@
     received his B.S. in Mechatronics Engineering at Instituto Tecnológico y de Estudios Superiores de Monterrey, in 2025. During his studies, he participated in a research stay on Model Predictive Control and was part of the campus' competitive robotics student group through a mechanical engineering role.
 - id: ruble
   given: Louis
-  family: Ruble
+  family: Rublé
   role: alumni
   from: 2026-05-01
   past-roles:
@@ -2204,7 +2210,7 @@
   to: 2028-09-30
   nationality: bd
 - id: euribe
-  given: Andree Alonso
+  given: Andrée Alonso
   family: Euribe Vargas
   role: alumni
   from: 2026-05-15
@@ -2259,7 +2265,7 @@
     received a BSc in Physics at University of Helsinki, and a PhD in Computational Linguistics at University of Manchester Institute of Science and Technology (UMIST). She was awarded a JSPS Fellowship for research at Nara Institute of Science and Technology (NAIST), and was Invited Researcher at ATR Research Labs in Kyoto, and Visiting Professor at Doshisha University. She is Adjunct Professor at University of Helsinki and University of Tampere, Finland. She joined CNRS-AIST Joint Research Lab as Adjunct Member in 2026, after eight years at AIST AI Research Lab (AIRC) in Tokyo Waterfront. <br>She is Life Member of Clare Hall at University of Cambridge, member of ELLIS (European AI network of excellence), member of Japanese Society for Artificial Intelligence, and member of ACM and IEEE. In the Spoken Dialogue Systems research community, she served as Secretary-Treasurer of SIGDial for many years, and is a Steering Committee member for the IWSDS international workshop series. <br>Her research concerns human-robot interaction, spoken dialogue systems, multimodal communication (speech, gaze, gestures), generative dialogue models, and creative use of robots in practical applications. She has published widely on these topics, including three books and over 300 research papers. Amongst her most highly cited research contributions are the MUMIN standards for multimodal corpus annotation developed in the Nordic NOMCO project, and her work on eye-gaze in turn-taking done at Doshisha University. She developed Constructive Dialogue Model as a general framework for interaction. With Graham Wilcock she developed WikiTalk, a Wikipedia-based robot dialogue system which won an award in Best Robot Design (Software Category) at International Conference of Social Robotics in 2017. She has led numerous international research projects, most recently heading dialogue research in the e-VITA EU-Japan collaboration project at AIST AIRC. 
 - id: gomez-vargas
   given: Roberto Raymundo
-  family: Gomez-Vargas
+  family: Gómez Vargas
   role: alumni
   from: 2026-09-05
   past-roles:
@@ -2478,9 +2484,12 @@
 - id: tovar-mendoza
   given: Hector
   family: Tovar Mendoza
-  role: undergraduate
-  from: 2026-09-01
-  to: 2026-12-17
+  role: alumni
+  from: 2026-12-18
+  past-roles:
+    - role: undergraduate
+      from: 2026-09-01
+      to: 2026-12-17
   nationality: mx
   linkedln: "https://www.linkedin.com/in/hectortovarm"
   website: "https://hector-tovar-portfolio.vercel.app/"
@@ -2490,9 +2499,12 @@
 - id: dominguez-morales
   given: José Luis
   family: Domínguez Morales
-  role: undergraduate
-  from: 2026-09-01
-  to: 2026-12-17
+  role: alumni
+  from: 2026-12-18
+  past-roles:
+    - role: undergraduate
+      from: 2026-09-01
+      to: 2026-12-17
   nationality: mx
   linkedin: "https://www.linkedin.com/in/jose-luis-dominguez-morales"
   github: "https://github.com/JLDominguezM"
@@ -2627,6 +2639,13 @@
   from: 2026-09-01
   to: 2028-03-31
   nationality: gb
+- id: ozbeg
+  given: Furkan
+  family: Ozbeg
+  role: master
+  from: 2026-12-04
+  to: 2027-03-31
+  nationality: de
 - id: cavazos-gonzalez
   given: Jose
   family: Cavazos Gonzalez
@@ -2642,6 +2661,13 @@
   from: 2027-01-04
   to: 2027-04-02
   nationality: mx
+- id: suleiman
+  given: Wael
+  family: Suleiman
+  role: coming-adjunct
+  from: 2027-01-07
+  to: 2028-12-31
+  nationality: ca
 - id: rodriguez-chavez
   given: Graciela
   family: Rodríguez Cháv
@@ -2652,7 +2678,7 @@
 - id: trovatello
   given: Alessandro
   family: Trovatello
-  role: coming-phd
+  role: phd
   from: 2027-01-01
   to: 2027-12-31
   nationality: it
@@ -2663,3 +2689,10 @@
   from: 2027-04-05
   to: 2027-09-30
   nationality: br
+- id: montagnon
+  given: Ludovic
+  family: Montagnon
+  role: coming-phd
+  from: 2027-02-01
+  to: 2027-04-23
+  nationality: fr
