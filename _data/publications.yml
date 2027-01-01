@@ -12043,6 +12043,7 @@
     given: Satoshi
   pdf: https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aisy.70564
   lab: jrl
+  month: december
   projects:
   - ms3_mirai
 - id: filliung:icra:2024
